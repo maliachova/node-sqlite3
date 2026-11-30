@@ -3,6 +3,41 @@
       'sqlite_version%':'3520000',
       "toolset%":'',
   },
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
   'target_defaults': {
     'default_configuration': 'Release',
     'conditions': [
